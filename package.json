@@ -1,0 +1,20 @@
+{
+  "name": "kt1-web-components",
+  "version": "1.0.0",
+  "description": "A project to create web components for styled headers and list items.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "npx serve ./src",
+    "build": "echo 'Build step not defined'"
+  },
+  "keywords": [
+    "web-components",
+    "custom-elements",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}

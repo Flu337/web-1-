@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    margin: 0;
+    padding: 10px 0;
+}
+
+.styled-header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.list-item {
+    list-style: none;
+    padding: 10px;
+    position: relative;
+}
+
+.list-item::before {
+    content: '✔'; /* Символ маркера */
+    position: absolute;
+    left: -20px; /* Отступ для маркера */
+    color: #4CAF50; /* Цвет маркера */
+    font-size: 20px; /* Размер маркера */
+}
